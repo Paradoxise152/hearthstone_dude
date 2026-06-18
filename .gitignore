@@ -1,0 +1,34 @@
+# Build outputs
+[Hh]DT.AIBridge/obj/
+[Hh]DT.AIOverlay/obj/
+[Hh]DT.AIBridge/bin/
+[Hh]DT.AIOverlay/bin/
+*.dll
+*.pdb
+*.exe
+*.cache
+*.FileListAbsolute.txt
+*.g.cs
+*.baml
+*.Up2Date
+
+# NuGet
+packages/
+
+# IDE
+.vs/
+*.suo
+*.user
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime config files (may contain secrets)
+config.json
+bridge-config.json
+
+# Log files
+*.log

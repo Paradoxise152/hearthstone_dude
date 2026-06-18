@@ -1,0 +1,17 @@
+{
+  "BridgeUrl": "http://localhost:16879",
+  "AI": {
+    "ApiKey": "",
+    "BaseUrl": "https://api.openai.com/v1",
+    "Model": "gpt-4o-mini",
+    "Temperature": 0.3,
+    "MaxTokens": 500
+  },
+  "Overlay": {
+    "X": 800,
+    "Y": 300,
+    "Opacity": 0.9,
+    "FontSize": 13
+  },
+  "Language": "zh-CN"
+}
